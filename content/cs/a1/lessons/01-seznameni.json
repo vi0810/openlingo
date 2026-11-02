@@ -1,0 +1,251 @@
+{
+  "id": "cs-a1-01",
+  "slug": "seznameni",
+  "title": "Знайомство та привітання",
+  "subtitle": "Seznámení a pozdravy",
+  "minutes": 20,
+  "goals": [
+    "Привітатися й попрощатися",
+    "Представитися та запитати ім’я",
+    "Сказати, звідки ви, використовуючи být"
+  ],
+  "audio": {
+    "src": "/audio/seznameni.mp3",
+    "title": "Перша зустріч у мовному клубі",
+    "credit": "Синтезоване демонстраційне озвучення eSpeak NG. Оригінальний текст OpenLingo, CC BY 4.0.",
+    "offlineAllowed": true
+  },
+  "dialogue": [
+    {
+      "speaker": "Олена",
+      "cs": "Dobrý den! Jmenuju se Olena. Jak se jmenujete?",
+      "uk": "Добрий день! Мене звати Олена. Як вас звати?"
+    },
+    {
+      "speaker": "Адам",
+      "cs": "Dobrý den! Já jsem Adam. Těší mě.",
+      "uk": "Добрий день! Я Адам. Приємно познайомитися."
+    },
+    {
+      "speaker": "Олена",
+      "cs": "Taky mě těší. Jste z Česka?",
+      "uk": "Мені теж приємно. Ви з Чехії?"
+    },
+    {
+      "speaker": "Адам",
+      "cs": "Ano, jsem z Brna. A vy?",
+      "uk": "Так, я з Брно. А ви?"
+    },
+    {
+      "speaker": "Олена",
+      "cs": "Jsem z Ukrajiny. Teď bydlím v Praze.",
+      "uk": "Я з України. Зараз живу в Празі."
+    },
+    {
+      "speaker": "Адам",
+      "cs": "Vítejte v Praze!",
+      "uk": "Ласкаво просимо до Праги!"
+    },
+    {
+      "speaker": "Олена",
+      "cs": "Děkuju. Na shledanou!",
+      "uk": "Дякую. До побачення!"
+    },
+    {
+      "speaker": "Адам",
+      "cs": "Na shledanou!",
+      "uk": "До побачення!"
+    }
+  ],
+  "words": [
+    {
+      "id": "cs-dobry-den",
+      "cs": "Dobrý den",
+      "uk": "Добрий день",
+      "note": "Нейтральне ввічливе привітання"
+    },
+    {
+      "id": "cs-ahoj",
+      "cs": "Ahoj",
+      "uk": "Привіт / бувай",
+      "note": "Для друзів і знайомих"
+    },
+    {
+      "id": "cs-na-shledanou",
+      "cs": "Na shledanou",
+      "uk": "До побачення",
+      "note": "Ввічливе прощання"
+    },
+    {
+      "id": "cs-jmenovat",
+      "cs": "Jmenuju se…",
+      "uk": "Мене звати…",
+      "note": "Також: Jmenuji se…"
+    },
+    {
+      "id": "cs-tesi",
+      "cs": "Těší mě",
+      "uk": "Приємно познайомитися",
+      "note": "Відповідь: Taky mě těší"
+    },
+    {
+      "id": "cs-dekuju",
+      "cs": "Děkuju",
+      "uk": "Дякую",
+      "note": "Також: Děkuji"
+    },
+    {
+      "id": "cs-prosim",
+      "cs": "Prosím",
+      "uk": "Будь ласка",
+      "note": "Також відповідь на подяку"
+    },
+    {
+      "id": "cs-ano",
+      "cs": "Ano",
+      "uk": "Так",
+      "note": "Ствердна відповідь"
+    },
+    {
+      "id": "cs-ne",
+      "cs": "Ne",
+      "uk": "Ні",
+      "note": "Заперечна відповідь"
+    },
+    {
+      "id": "cs-ja",
+      "cs": "Já",
+      "uk": "Я",
+      "note": "Особовий займенник"
+    },
+    {
+      "id": "cs-vy",
+      "cs": "Vy",
+      "uk": "Ви",
+      "note": "Множина або ввічливе звертання"
+    },
+    {
+      "id": "cs-byt",
+      "cs": "Být",
+      "uk": "Бути",
+      "note": "Já jsem — я є"
+    },
+    {
+      "id": "cs-odkud",
+      "cs": "Odkud?",
+      "uk": "Звідки?",
+      "note": "Odkud jste? — Звідки ви?"
+    },
+    {
+      "id": "cs-cesko",
+      "cs": "Česko",
+      "uk": "Чехія",
+      "note": "z Česka — з Чехії"
+    },
+    {
+      "id": "cs-ukrajina",
+      "cs": "Ukrajina",
+      "uk": "Україна",
+      "note": "z Ukrajiny — з України"
+    },
+    {
+      "id": "cs-ted",
+      "cs": "Teď",
+      "uk": "Зараз",
+      "note": "Teď bydlím v Praze"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cs-a1-01-e1",
+      "type": "choice",
+      "prompt": "Ви вперше зустрічаєте викладача. Як привітаєтеся?",
+      "options": ["Ahoj!", "Dobrý den!", "Na shledanou!"],
+      "answer": "Dobrý den!",
+      "explanation": "Dobrý den — ввічливе привітання. Ahoj доречно з друзями, а Na shledanou — це прощання."
+    },
+    {
+      "id": "cs-a1-01-e2",
+      "type": "fill",
+      "prompt": "Доповніть: Já ___ z Ukrajiny.",
+      "answer": "jsem",
+      "accepted": [],
+      "explanation": "Із займенником já вживаємо jsem: Já jsem z Ukrajiny — Я з України."
+    },
+    {
+      "id": "cs-a1-01-e3",
+      "type": "match",
+      "prompt": "Поєднайте чеські вислови з українськими перекладами.",
+      "pairs": [
+        {
+          "cs": "Těší mě",
+          "uk": "Приємно познайомитися"
+        },
+        {
+          "cs": "Děkuju",
+          "uk": "Дякую"
+        },
+        {
+          "cs": "Na shledanou",
+          "uk": "До побачення"
+        }
+      ],
+      "explanation": "Těší mě — приємно познайомитися; Děkuju — дякую; Na shledanou — до побачення."
+    },
+    {
+      "id": "cs-a1-01-e4",
+      "type": "fill",
+      "prompt": "Доповніть: Vy ___ z Česka?",
+      "answer": "jste",
+      "accepted": [],
+      "explanation": "Із vy вживаємо jste. Це також ввічливе звертання до однієї людини."
+    }
+  ],
+  "grammar": {
+    "title": "Бути собою: дієслово být",
+    "description": "Українською ми кажемо «Я Олена». Чеською додаємо дієслово «бути»: Já jsem Olena. Його форма залежить від того, про кого говоримо.",
+    "rows": [
+      {
+        "pronoun": "já",
+        "form": "jsem",
+        "example": "Já jsem Olena.",
+        "translation": "Я Олена."
+      },
+      {
+        "pronoun": "ty",
+        "form": "jsi",
+        "example": "Ty jsi Adam.",
+        "translation": "Ти Адам."
+      },
+      {
+        "pronoun": "on / ona / ono",
+        "form": "je",
+        "example": "Ona je z Prahy.",
+        "translation": "Вона з Праги."
+      },
+      {
+        "pronoun": "my",
+        "form": "jsme",
+        "example": "My jsme z Ukrajiny.",
+        "translation": "Ми з України."
+      },
+      {
+        "pronoun": "vy",
+        "form": "jste",
+        "example": "Vy jste z Česka?",
+        "translation": "Ви з Чехії?"
+      },
+      {
+        "pronoun": "oni / ony / ona",
+        "form": "jsou",
+        "example": "Oni jsou z Brna.",
+        "translation": "Вони з Брно."
+      }
+    ],
+    "noteTitle": "«Ти» чи «ви»?",
+    "note": "Ty — для друзів. Vy — ввічливе звертання до незнайомої людини або звертання до кількох людей. Займенник часто можна пропустити: Jsem z Ukrajiny."
+  },
+  "dialogueTitle": "Приємно познайомитися!",
+  "dialogueContext": "Олена й Адам зустрічаються у мовному клубі в Празі. Послухайте їхню розмову, а потім прочитайте діалог уголос.",
+  "dialogueNote": "Jmenuju se та Jmenuji se означають «мене звати». Обидві форми правильні; другу частіше зустрінете в офіційному мовленні."
+}

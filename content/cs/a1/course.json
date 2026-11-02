@@ -1,0 +1,106 @@
+{
+  "id": "cs-a1",
+  "slug": "czech-a1",
+  "language": "cs",
+  "level": "A1",
+  "title": "Чеська з першого слова",
+  "description": "Перші розмови, зрозуміла граматика та маленькі відкриття щодня. Ваш спокійний початок у чеській мові.",
+  "lessons": [
+    {
+      "id": "cs-a1-01",
+      "slug": "seznameni",
+      "title": "Знайомство та привітання",
+      "subtitle": "Seznámení a pozdravy",
+      "minutes": 20,
+      "published": true
+    },
+    {
+      "id": "cs-a1-02",
+      "slug": "zeme",
+      "title": "Країни, мови й національності",
+      "subtitle": "Země a jazyky",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-03",
+      "slug": "cisla",
+      "title": "Числа та особисті дані",
+      "subtitle": "Čísla a osobní údaje",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-04",
+      "slug": "rodina",
+      "title": "Родина",
+      "subtitle": "Moje rodina",
+      "minutes": 20,
+      "published": false
+    },
+    {
+      "id": "cs-a1-05",
+      "slug": "den",
+      "title": "Щоденні справи",
+      "subtitle": "Můj den",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-06",
+      "slug": "cas",
+      "title": "Час і розклад",
+      "subtitle": "Čas a plán",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-07",
+      "slug": "jidlo",
+      "title": "Їжа та кафе",
+      "subtitle": "Jídlo a kavárna",
+      "minutes": 30,
+      "published": false
+    },
+    {
+      "id": "cs-a1-08",
+      "slug": "nakupovani",
+      "title": "Покупки",
+      "subtitle": "Nakupování",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-09",
+      "slug": "mesto",
+      "title": "Місто й напрямки",
+      "subtitle": "Ve městě",
+      "minutes": 30,
+      "published": false
+    },
+    {
+      "id": "cs-a1-10",
+      "slug": "bydleni",
+      "title": "Житло",
+      "subtitle": "Kde bydlím",
+      "minutes": 25,
+      "published": false
+    },
+    {
+      "id": "cs-a1-11",
+      "slug": "cestovani",
+      "title": "Подорожі",
+      "subtitle": "Cestování",
+      "minutes": 30,
+      "published": false
+    },
+    {
+      "id": "cs-a1-12",
+      "slug": "zdravi",
+      "title": "Здоров’я та повторення",
+      "subtitle": "Zdraví a opakování",
+      "minutes": 30,
+      "published": false
+    }
+  ]
+}
